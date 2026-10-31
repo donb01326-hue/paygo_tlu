@@ -27,7 +27,7 @@ export default function SupportPage() {
 
   const handleTelegramSupport = () => {
     // Open Telegram support link in a new tab
-    const telegramUrl = "https://t.me/wredpay"
+    const telegramUrl = "https://t.me/Trusted_clinton"
     window.open(telegramUrl, "_blank")
   }
 
