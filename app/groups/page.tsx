@@ -23,11 +23,11 @@ export default function GroupsPage() {
   }, [router])
 
   const handleJoinWhatsApp = () => {
-    window.open("https://chat.whatsapp.com/HxwsYUznz7J2fYsxvxMA6H?mode=gi_t?mode=gi_t", "_blank")
+    window.open("https://chat.whatsapp.com/Ke9qyfTN5u57fJJJ6chZ7t?s=cl&p=i&mlu=4&ilr=4&iam=2", "_blank")
   }
 
   const handleJoinTelegram = () => {
-    window.open("https://t.me/bluepaylimited0x")
+    window.open("https://t.me/wredpay")
   }
 
   if (!userData) {
